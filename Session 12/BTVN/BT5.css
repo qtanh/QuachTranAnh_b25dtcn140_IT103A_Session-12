@@ -1,0 +1,80 @@
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(248, 249, 250, 1);
+}
+.intro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.first p{
+    text-align: center;
+    padding: 12px;
+    color: rgba(33, 37, 41, 0.75);
+}
+h1{
+    text-align: center;
+}
+.sma{
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+}
+.sma p{
+    border: 1px solid rgba(99, 102, 241, 0.1);
+    background-color: rgba(99, 102, 241, 0.1);
+    height: 28px;width: 175px;
+    color: rgba(99, 102, 241, 1);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    display: flex;
+    justify-content: center;
+}
+.question{
+    border: 1px solid black;
+    width: 880px;
+    height: 343px;
+}
+.firstt{
+    background-color: rgba(99, 102, 241, 1);
+}
+.firstt, .second, .third, .fourth, .fivth, .sixth{
+    display: flex;
+    justify-content: space-between;
+    padding: 18px;
+}
+@media screen and (max-width: 1200px) {
+    .firstt, .second, .third, .fourth, .fivth, .sixth{
+    flex-wrap: wrap;
+}
+.intro{
+    flex-wrap: wrap;
+}
+}
+@media screen and (max-width: 768px) {
+    .firstt, .second, .third, .fourth, .fivth, .sixth{
+    flex-wrap: wrap;
+}
+.intro{
+    flex-wrap: wrap;
+}
+}
+@media screen and (max-width: 600px) {
+    .firstt, .second, .third, .fourth, .fivth, .sixth{
+    flex-wrap: wrap;
+}
+.intro{
+    flex-wrap: wrap;
+}
+.question{
+    height: 375px;
+}
+}

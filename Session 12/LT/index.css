@@ -1,0 +1,22 @@
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+}
+.respon{
+    background-color: aqua;
+}
+@media screen and (max-width: 1200px){
+    .respon{
+        background-color: gray;
+    }
+}
+@media screen and (max-width: 992px) {
+    .respon{
+        background-color: tomato;
+    }
+}
+@media screen and (max-width: 600px) {
+    .respon{
+        background-color: rgb(20, 255, 204);
+    }
+}

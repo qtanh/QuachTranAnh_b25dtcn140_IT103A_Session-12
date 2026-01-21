@@ -1,0 +1,70 @@
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+}
+.tag{
+    border: 1px solid white;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    box-shadow: 2px 2px rgb(211, 211, 211);
+    width: 225px;
+    margin: 36px;
+}
+.hot{
+    background: linear-gradient(rgb(136, 136, 250), rgb(255, 154, 255));
+    height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.icon{
+    font-size: 36px;
+}
+.spw{
+    display: flex;
+    justify-content: flex-end;
+    color: white;
+    position: relative;
+    bottom: 120px;
+    padding: 5px;
+}
+.rate{
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+}
+.mint{
+    background-color: rgba(5, 42, 255, 0.308);
+    color: blue;
+    border: 1px solid rgba(5, 42, 255, 0.308);
+    border-radius: 5px;
+}
+.cod p{
+    font-size: 12px;
+    font-weight: 100;
+    padding: 5px;
+}
+.static {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+hr{
+    margin-left: 25px;
+    width: 175px;
+}
+.price{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    color: rgba(0, 0, 255, 0.397);
+}
+.price a{
+    text-decoration: none;
+    color: white;
+    background-color: rgba(0, 0, 255, 0.589);
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 255, 0.589);
+    padding: 2px;
+}

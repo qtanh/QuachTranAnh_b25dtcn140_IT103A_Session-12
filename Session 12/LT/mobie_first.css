@@ -1,0 +1,25 @@
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+}
+.mobile{
+    background-color: deeppink;
+    text-align: center;
+}
+@media screen and (min-width: 600px) {
+    .mobile{
+        background-color: blue;
+        width: 125px;
+        height: 125px;
+        transform: skew(36deg);
+    }
+}
+@media screen and (min-width:768px) {
+    .mobile{
+        background-color: red;
+        transform: rotate(36deg);
+    }
+}
+p{
+    font-size: 64px;
+}

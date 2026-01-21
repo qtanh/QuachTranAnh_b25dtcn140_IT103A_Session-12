@@ -1,0 +1,64 @@
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+}
+footer{
+    background-color: rgba(17, 24, 39, 1);
+    color: white;
+    width: 100%;
+    height: 425px;
+}
+.slogan h3{
+    color: rgba(102, 126, 234, 1);
+}
+.fa-brands{
+    border-radius: 50%;
+    padding: 12px;
+    text-align: center;
+}
+.overall{
+    display: flex;
+    justify-content: space-around;
+    padding: 36px;
+    gap: 12px;
+}
+.slogan{
+    padding: 36px;
+}
+p{
+    padding: 12px;
+}
+.lastlayer{
+    display: flex;
+    justify-content: space-between;
+}
+@media screen and (max-width: 1200px) {
+    .overall{
+        flex-wrap: wrap;
+    }
+    .lastlayer{
+        flex-wrap: wrap;
+    }
+    footer{
+        height: 650px;
+    }
+}
+@media screen and (max-width: 786px) {
+    .overall{
+        flex-wrap: wrap;
+    }
+    .lastlayer{
+        flex-wrap: wrap;
+    }
+}
+@media screen and (max-width: 600px) {
+    .overall{
+        flex-wrap: wrap;
+    }
+    .lastlayer{
+        flex-wrap: wrap;
+    }
+    footer{
+        height: 850px;
+    }
+}
